@@ -1,0 +1,11 @@
+App(
+    appid="marauder_netscan",
+    name="Marauder NetScan",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="netscan_app",
+    stack_size=4 * 1024,
+    fap_category="GPIO",
+    fap_icon="icon.png",
+    fap_version="1.0",
+    fap_description="Join a WiFi network via the ESP32 Marauder dev board, run ping + port scans, save results to SD.",
+)
